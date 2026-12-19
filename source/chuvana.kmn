@@ -1,0 +1,43 @@
+c Chuvana Keyboard for Preperchuvan
+store(&VERSION) '15.0'
+store(&NAME) 'Chuvana'
+store(&TARGETS) 'mobile web desktop'
+store(&KEYBOARDVERSION) '1.0'
+store(&LAYOUTFILE) 'chuvana.keyman-touch-layout'
+store(&VISUALKEYBOARD) 'chuvana.kvks'
+
+begin Unicode > use(main)
+
+group(main) using keys
+  c Convert lowercase a-z to uppercase A-Z (unicase for Preperchuvan1.ttf)
+  + [K_A] > 'A'
+  + [K_B] > 'B'
+  + [K_C] > 'C'
+  + [K_D] > 'D'
+  + [K_E] > 'E'
+  + [K_F] > 'F'
+  + [K_G] > 'G'
+  + [K_H] > 'H'
+  + [K_I] > 'I'
+  + [K_J] > 'J'
+  + [K_K] > 'K'
+  + [K_L] > 'L'
+  + [K_M] > 'M'
+  + [K_N] > 'N'
+  + [K_O] > 'O'
+  + [K_P] > 'P'
+  + [K_Q] > 'Q'
+  + [K_R] > 'R'
+  + [K_S] > 'S'
+  + [K_T] > 'T'
+  + [K_U] > 'U'
+  + [K_V] > 'V'
+  + [K_W] > 'W'
+  + [K_X] > 'X'
+  + [K_Y] > 'Y'
+  + [K_Z] > 'Z'
+
+  c Special Ha / Za vowel-word rules using double-quote mark
+  '"' + [K_H] > U+E000
+  '"' + [K_Z] > U+E001
+  

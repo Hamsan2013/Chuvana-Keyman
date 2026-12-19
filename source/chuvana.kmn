@@ -4,7 +4,6 @@ store(&NAME) 'Chuvana'
 store(&TARGETS) 'mobile web desktop'
 store(&KEYBOARDVERSION) '1.0'
 store(&LAYOUTFILE) 'chuvana.keyman-touch-layout'
-store(&VISUALKEYBOARD) 'chuvana.kvks'
 
 begin Unicode > use(main)
 

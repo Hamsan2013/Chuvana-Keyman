@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package>
+  <System>
+    <KeymanDeveloperVersion>17.0</KeymanDeveloperVersion>
+    <FileVersion>7.0</FileVersion>
+  </System>
+  <Options>
+    <ExecuteProgram></ExecuteProgram>
+    <ReadMeFile></ReadMeFile>
+    <MSIFileName></MSIFileName>
+    <MSIOptions></MSIOptions>
+    <FollowKeyboardVersion/>
+  </Options>
+  <StartMenu>
+    <Folder></Folder>
+    <Items/>
+  </StartMenu>
+  <Info>
+    <Name URL="">Chuvana (Preperchuvan)</Name>
+    <Copyright URL="">© AD Developers</Copyright>
+    <Author URL="">Hamsan</Author>
+    <Version URL="">1.0</Version>
+  </Info>
+  <Files>
+    <File>
+      <Name>..\build\chuvana.js</Name>
+      <Description></Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.js</FileType>
+    </File>
+    <File>
+      <Name>Preperchuvan1.ttf</Name>
+      <Description>Chuvana Font</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.ttf</FileType>
+    </File>
+  </Files>
+  <Keyboards>
+    <Keyboard>
+      <Name>Chuvana</Name>
+      <ID>chuvana</ID>
+      <Version>1.0</Version>
+      <OSKFont>Preperchuvan1.ttf</OSKFont>
+      <DisplayFont>Preperchuvan1.ttf</DisplayFont>
+      <Languages>
+        <Language ID="und">Undetermined</Language>
+      </Languages>
+    </Keyboard>
+  </Keyboards>
+  <Strings/>
+</Package>

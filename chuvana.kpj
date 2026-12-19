@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<KeymanDeveloperProject>
+  <Options>
+    <BuildPath>$PROJECTPATH\build</BuildPath>
+  </Options>
+  <Files>
+    <File>
+      <ID>id_kmn</ID>
+      <Filename>chuvana.kmn</Filename>
+      <Filepath>source\chuvana.kmn</Filepath>
+      <FileType>.kmn</FileType>
+    </File>
+    <File>
+      <ID>id_kps</ID>
+      <Filename>chuvana.kps</Filename>
+      <Filepath>source\chuvana.kps</Filepath>
+      <FileType>.kps</FileType>
+    </File>
+  </Files>
+</KeymanDeveloperProject>
